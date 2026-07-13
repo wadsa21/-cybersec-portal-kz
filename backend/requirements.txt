@@ -1,0 +1,35 @@
+# Core
+Django>=5.1,<5.2
+djangorestframework>=3.15,<3.16
+djangorestframework-simplejwt>=5.3,<6.0
+django-cors-headers>=4.4
+django-filter>=24.3
+drf-spectacular>=0.27
+
+# MFA (TOTP)
+django-otp>=1.5
+qrcode>=8.0
+
+# Async / background
+celery>=5.4,<6.0
+redis>=5.0
+
+# DB / config
+psycopg[binary]>=3.2
+dj-database-url>=2.2
+python-dotenv>=1.0
+
+# Security / crypto (field-level encryption of sensitive finding data)
+cryptography>=43.0
+
+# Storage (reports & evidence) — S3-compatible with server-side encryption
+boto3>=1.35
+django-storages>=1.14
+
+# Server
+gunicorn>=23.0
+
+# Tests / dev
+pytest>=8.3
+pytest-django>=4.9
+factory-boy>=3.3
