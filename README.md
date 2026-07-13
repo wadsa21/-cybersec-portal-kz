@@ -72,3 +72,4 @@ python manage.py createsuperuser   # to enter findings/incidents via /admin/
 
 23 backend tests passing; frontend typechecks and builds. Verified end-to-end
 against a live server (register→org→asset→order→ingest→findings→compliance).
+# -cybersec-portal-kz
